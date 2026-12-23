@@ -1,0 +1,36 @@
+{
+  "engine": "NOCA standalone browser controller",
+  "layout": "flip",
+  "row": {
+    "event": "Sea Glass",
+    "place": "Riverside",
+    "doors": "09:45"
+  },
+  "steps": [
+    {
+      "role": "textbox",
+      "name": "Venue",
+      "slot": "place"
+    },
+    {
+      "role": "textbox",
+      "name": "Doors",
+      "slot": "doors"
+    },
+    {
+      "role": "textbox",
+      "name": "Event title",
+      "slot": "event"
+    },
+    {
+      "role": "button",
+      "name": "Preview poster"
+    },
+    {
+      "role": "button",
+      "name": "Approve print"
+    }
+  ],
+  "observation": "\u25d2 \u00a0Proof Press\nEvent poster studio\n02 / Complete\nReady to print\nPoster approved in this browser only.\nProof Press \u00a0 / \u00a0 Live series\nSea Glass\nRiverside \u00b7 09:45\nProof Press / Local edition\nPrint approved",
+  "passed": true
+}

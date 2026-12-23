@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proof Press · Poster studio</title>
+<style>
+*{box-sizing:border-box}body{font:16px system-ui;background:#f7f4ee;color:#232d28;margin:5% auto;max-width:990px;padding:0 28px}
+header,article,footer{display:flex;justify-content:space-between;align-items:center;gap:24px}
+header{padding-bottom:24px;border-bottom:2px solid;font-size:21px;font-weight:740}
+small,aside{font:12px monospace;text-transform:uppercase;letter-spacing:1px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin:40px 0}
+h1{font-size:33px;letter-spacing:-1px;margin:12px 0}p{color:#5b6860}
+label{display:block;font-size:14px;font-weight:600;margin:20px 0}
+input,button{font:inherit;font-size:16px;padding:12px;border:1px solid #adb3af;border-radius:8px;background:white}
+input{display:block;margin-top:8px;width:100%;font-weight:400}
+button{cursor:pointer;color:#fff;background:#184736;border-color:transparent;font-weight:600}
+article{flex-direction:column;padding:32px;background:#f1ac70;color:#1b3027;align-items:stretch;border-radius:2px;min-height:465px;overflow-wrap:anywhere}
+strong{font-size:55px;letter-spacing:-2px;line-height:1}
+figure{margin:0;background:repeating-radial-gradient(circle at 50% 100%,#1a4133 0 11px,transparent 12px 21px);height:175px}
+footer{border-top:1px solid #bbb;padding-top:20px;color:#4b6253}
+.flip article{order:-1}.flip article{background:#c8c0fc}
+@media(max-width:730px){main{display:flex;flex-direction:column}.flip article{order:0}article{margin-top:22px}}
+</style>
+<header>◒ &nbsp;Proof Press <small>Event poster studio</small></header>
+<main>
+<section><aside>01 / Details</aside><h1>Make a poster</h1><p>Compose a print for your next gathering.</p>
+<form id="editor">
+<label>Event title<input aria-label="Event title" name="title" required autocomplete="off"></label>
+<label>Venue<input aria-label="Venue" name="venue" required autocomplete="off"></label>
+<label>Doors<input aria-label="Doors" name="time" required autocomplete="off"></label>
+<button aria-label="Preview poster">Preview poster</button>
+</form>
+<div hidden id="review"><p>Check the poster, then approve the print.</p><button aria-label="Approve print">Approve print</button></div>
+</section>
+<article><aside>Proof Press &nbsp; / &nbsp; Live series</aside><strong>Untitled</strong><figure></figure><aside id="details">Venue · Doors</aside></article>
+</main><footer><small>Proof Press / Local edition</small><output>Draft</output></footer>
+<script>
+const form=document.querySelector("form"), review=document.querySelector("#review"), output=document.querySelector("output");
+const mode=location.hash.slice(1);
+if(mode==="flip"||mode==="mobile"){
+ document.body.classList.add("flip");
+ form.prepend(form.querySelectorAll("label")[2]);
+ for(const [i,el] of [...form.querySelectorAll("input")].entries()) el.name="control-"+i;
+}
+if(mode==="duplicate") form.prepend(form.querySelector("label").cloneNode(true));
+if(mode==="missing") form.querySelector("label").remove();
+form.onsubmit=e=>{
+ e.preventDefault();
+ const value=label=>form.querySelector('[aria-label="'+label+'"]').value;
+ document.querySelector("strong").textContent=value("Event title");
+ document.querySelector("#details").textContent=value("Venue")+" · "+value("Doors");
+ form.hidden=true;review.hidden=false;output.textContent="Preview";
+};
+review.querySelector("button").onclick=()=>{
+ output.textContent="Print approved";
+ review.hidden=true;
+ document.querySelector("h1").textContent="Ready to print";
+ document.querySelector("section p").textContent="Poster approved in this browser only.";
+ document.querySelector("section aside").textContent="02 / Complete";
+};
+</script>
+</html>

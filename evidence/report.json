@@ -1,0 +1,157 @@
+{
+  "engine": "Playwright Chromium",
+  "source": "scripted teacher",
+  "runs": [
+    {
+      "layout": "standard",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Low Tide",
+        "place": "Pier 3",
+        "doors": "21:00"
+      },
+      "rendered": [
+        "Low Tide",
+        "Pier 3 · 21:00",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "standard",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Field Notes",
+        "place": "Room A & B",
+        "doors": "09:15"
+      },
+      "rendered": [
+        "Field Notes",
+        "Room A & B · 09:15",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "standard",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Café 42",
+        "place": "Galería Sur",
+        "doors": "17:45"
+      },
+      "rendered": [
+        "Café 42",
+        "Galería Sur · 17:45",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "flip",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Low Tide",
+        "place": "Pier 3",
+        "doors": "21:00"
+      },
+      "rendered": [
+        "Low Tide",
+        "Pier 3 · 21:00",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "flip",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Field Notes",
+        "place": "Room A & B",
+        "doors": "09:15"
+      },
+      "rendered": [
+        "Field Notes",
+        "Room A & B · 09:15",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "flip",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Café 42",
+        "place": "Galería Sur",
+        "doors": "17:45"
+      },
+      "rendered": [
+        "Café 42",
+        "Galería Sur · 17:45",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "mobile",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Low Tide",
+        "place": "Pier 3",
+        "doors": "21:00"
+      },
+      "rendered": [
+        "Low Tide",
+        "Pier 3 · 21:00",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "mobile",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Field Notes",
+        "place": "Room A & B",
+        "doors": "09:15"
+      },
+      "rendered": [
+        "Field Notes",
+        "Room A & B · 09:15",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "mobile",
+      "browser": "161.0.8219.4",
+      "input": {
+        "event": "Café 42",
+        "place": "Galería Sur",
+        "doors": "17:45"
+      },
+      "rendered": [
+        "Café 42",
+        "Galería Sur · 17:45",
+        "Print approved"
+      ],
+      "passed": true
+    },
+    {
+      "layout": "duplicate",
+      "browser": "161.0.8219.4",
+      "result": "stopped",
+      "reason": "Expected one textbox named Event title",
+      "status": "Draft",
+      "passed": true
+    },
+    {
+      "layout": "missing",
+      "browser": "161.0.8219.4",
+      "result": "stopped",
+      "reason": "Expected one textbox named Event title",
+      "status": "Draft",
+      "passed": true
+    }
+  ]
+}

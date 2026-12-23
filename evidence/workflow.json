@@ -1,0 +1,25 @@
+[
+  {
+    "role": "textbox",
+    "name": "Venue",
+    "slot": "place"
+  },
+  {
+    "role": "textbox",
+    "name": "Doors",
+    "slot": "doors"
+  },
+  {
+    "role": "textbox",
+    "name": "Event title",
+    "slot": "event"
+  },
+  {
+    "role": "button",
+    "name": "Preview poster"
+  },
+  {
+    "role": "button",
+    "name": "Approve print"
+  }
+]
