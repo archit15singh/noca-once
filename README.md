@@ -1,6 +1,18 @@
 # NOCA Once
 
-Teach a browser a form workflow once. Replay it with fresh data, even when the fields move.
+Teach a browser once. Replay the workflow with new data, even in another app.
+
+## A task moves from row two to row five
+
+I recorded seven actions in TodoMVC React. On MDN TodoMatic, replaying the recorded row number renamed an existing task called **Sleep**. Following the task created in the demonstration let the browser rename and complete the right one instead.
+
+![TodoMVC React and TodoMatic running the same workflow with different tasks](competitors/evidence/transfer.gif)
+
+Across three local open-source app builds, matching by task title completed **9/9** valid reserved runs. Matching by row completed **2/9**. Both skipped three title collisions. The recorder learns how actions refer to earlier inputs. The supported UI actions are hand-coded.
+
+[Run the cross-app experiment and inspect the evidence](competitors/README.md)
+
+## The poster studio
 
 I taught a poster studio to fill in a venue, opening time and title, preview the poster and approve it. The next screen swaps the panels, changes the field names in HTML and moves the time control to the top. The same five learned steps still work.
 

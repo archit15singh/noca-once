@@ -1,0 +1,3002 @@
+{
+  "chromium": "161.0.8219.4",
+  "sha256": {
+    "agent.py": "abc0cf4830e9bcccef758656b1a7785db1f8a0c7af8d38fd303e31853eeeb810",
+    "apps.py": "de9783edc99a3674a7f52938c822c6b5b923209b074a0260afb7a951d364792d",
+    "run.py": "08d74d6a7b538a88f96a7483fede48ba375667b55ae6d9b2d912ee2de147e29e"
+  },
+  "example": {
+    "later": "Write credits",
+    "draft": "Rough cut",
+    "final": "Cut trailer"
+  },
+  "steps": [
+    {
+      "op": "create",
+      "value": "later"
+    },
+    {
+      "op": "create",
+      "value": "draft"
+    },
+    {
+      "op": "rename",
+      "value": "final",
+      "target": "draft",
+      "index": 1
+    },
+    {
+      "op": "complete",
+      "target": "final",
+      "index": 1
+    },
+    {
+      "op": "filter",
+      "name": "Completed"
+    },
+    {
+      "op": "filter",
+      "name": "Active"
+    },
+    {
+      "op": "filter",
+      "name": "All"
+    }
+  ],
+  "trials": [
+    {
+      "app": "react",
+      "case": "empty-seed",
+      "width": 390,
+      "strategy": "indexed",
+      "row": {
+        "later": "Sync A/V",
+        "draft": "Cue intro",
+        "final": "Intro ✓"
+      },
+      "seeds": [],
+      "status": "pass",
+      "before": [],
+      "observed": [
+        [
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "empty-seed",
+      "width": 390,
+      "strategy": "bound",
+      "row": {
+        "later": "Sync A/V",
+        "draft": "Cue intro",
+        "final": "Intro ✓"
+      },
+      "seeds": [],
+      "status": "pass",
+      "before": [],
+      "observed": [
+        [
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "prefix",
+      "width": 970,
+      "strategy": "indexed",
+      "row": {
+        "later": "Share draft",
+        "draft": "Review",
+        "final": "Review slides"
+      },
+      "seeds": [
+        "Review notes",
+        "Review + publish"
+      ],
+      "status": "mismatch",
+      "before": [
+        [
+          "Review notes",
+          false
+        ],
+        [
+          "Review + publish",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review slides",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "prefix",
+      "width": 970,
+      "strategy": "bound",
+      "row": {
+        "later": "Share draft",
+        "draft": "Review",
+        "final": "Review slides"
+      },
+      "seeds": [
+        "Review notes",
+        "Review + publish"
+      ],
+      "status": "pass",
+      "before": [
+        [
+          "Review notes",
+          false
+        ],
+        [
+          "Review + publish",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "unicode",
+      "width": 412,
+      "strategy": "indexed",
+      "row": {
+        "later": "Chai & chat",
+        "draft": "Café 1",
+        "final": "Café 2"
+      },
+      "seeds": [
+        "Café",
+        "Lunch",
+        "Pack"
+      ],
+      "status": "mismatch",
+      "before": [
+        [
+          "Café",
+          false
+        ],
+        [
+          "Lunch",
+          false
+        ],
+        [
+          "Pack",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Café 2",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "unicode",
+      "width": 412,
+      "strategy": "bound",
+      "row": {
+        "later": "Chai & chat",
+        "draft": "Café 1",
+        "final": "Café 2"
+      },
+      "seeds": [
+        "Café",
+        "Lunch",
+        "Pack"
+      ],
+      "status": "pass",
+      "before": [
+        [
+          "Café",
+          false
+        ],
+        [
+          "Lunch",
+          false
+        ],
+        [
+          "Pack",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "collision",
+      "width": 800,
+      "strategy": "indexed",
+      "row": {
+        "later": "Find stage",
+        "draft": "Practice",
+        "final": "Rehearse"
+      },
+      "seeds": [
+        "Rehearse"
+      ],
+      "status": "declined",
+      "before": [
+        [
+          "Rehearse",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Rehearse",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "collision",
+      "width": 800,
+      "strategy": "bound",
+      "row": {
+        "later": "Find stage",
+        "draft": "Practice",
+        "final": "Rehearse"
+      },
+      "seeds": [
+        "Rehearse"
+      ],
+      "status": "declined",
+      "before": [
+        [
+          "Rehearse",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Rehearse",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "vue",
+      "case": "empty-seed",
+      "width": 390,
+      "strategy": "indexed",
+      "row": {
+        "later": "Sync A/V",
+        "draft": "Cue intro",
+        "final": "Intro ✓"
+      },
+      "seeds": [],
+      "status": "pass",
+      "before": [],
+      "observed": [
+        [
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "vue",
+      "case": "empty-seed",
+      "width": 390,
+      "strategy": "bound",
+      "row": {
+        "later": "Sync A/V",
+        "draft": "Cue intro",
+        "final": "Intro ✓"
+      },
+      "seeds": [],
+      "status": "pass",
+      "before": [],
+      "observed": [
+        [
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "vue",
+      "case": "prefix",
+      "width": 970,
+      "strategy": "indexed",
+      "row": {
+        "later": "Share draft",
+        "draft": "Review",
+        "final": "Review slides"
+      },
+      "seeds": [
+        "Review notes",
+        "Review + publish"
+      ],
+      "status": "mismatch",
+      "before": [
+        [
+          "Review notes",
+          false
+        ],
+        [
+          "Review + publish",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review slides",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "vue",
+      "case": "prefix",
+      "width": 970,
+      "strategy": "bound",
+      "row": {
+        "later": "Share draft",
+        "draft": "Review",
+        "final": "Review slides"
+      },
+      "seeds": [
+        "Review notes",
+        "Review + publish"
+      ],
+      "status": "pass",
+      "before": [
+        [
+          "Review notes",
+          false
+        ],
+        [
+          "Review + publish",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "vue",
+      "case": "unicode",
+      "width": 412,
+      "strategy": "indexed",
+      "row": {
+        "later": "Chai & chat",
+        "draft": "Café 1",
+        "final": "Café 2"
+      },
+      "seeds": [
+        "Café",
+        "Lunch",
+        "Pack"
+      ],
+      "status": "mismatch",
+      "before": [
+        [
+          "Café",
+          false
+        ],
+        [
+          "Lunch",
+          false
+        ],
+        [
+          "Pack",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Café 2",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "vue",
+      "case": "unicode",
+      "width": 412,
+      "strategy": "bound",
+      "row": {
+        "later": "Chai & chat",
+        "draft": "Café 1",
+        "final": "Café 2"
+      },
+      "seeds": [
+        "Café",
+        "Lunch",
+        "Pack"
+      ],
+      "status": "pass",
+      "before": [
+        [
+          "Café",
+          false
+        ],
+        [
+          "Lunch",
+          false
+        ],
+        [
+          "Pack",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "vue",
+      "case": "collision",
+      "width": 800,
+      "strategy": "indexed",
+      "row": {
+        "later": "Find stage",
+        "draft": "Practice",
+        "final": "Rehearse"
+      },
+      "seeds": [
+        "Rehearse"
+      ],
+      "status": "declined",
+      "before": [
+        [
+          "Rehearse",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Rehearse",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "vue",
+      "case": "collision",
+      "width": 800,
+      "strategy": "bound",
+      "row": {
+        "later": "Find stage",
+        "draft": "Practice",
+        "final": "Rehearse"
+      },
+      "seeds": [
+        "Rehearse"
+      ],
+      "status": "declined",
+      "before": [
+        [
+          "Rehearse",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Rehearse",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "empty-seed",
+      "width": 390,
+      "strategy": "indexed",
+      "row": {
+        "later": "Sync A/V",
+        "draft": "Cue intro",
+        "final": "Intro ✓"
+      },
+      "seeds": [],
+      "status": "mismatch",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Intro ✓",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Intro ✓",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Intro ✓",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "empty-seed",
+      "width": 390,
+      "strategy": "bound",
+      "row": {
+        "later": "Sync A/V",
+        "draft": "Cue intro",
+        "final": "Intro ✓"
+      },
+      "seeds": [],
+      "status": "pass",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Cue intro",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ],
+        [
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sync A/V",
+            false
+          ],
+          [
+            "Intro ✓",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "prefix",
+      "width": 970,
+      "strategy": "indexed",
+      "row": {
+        "later": "Share draft",
+        "draft": "Review",
+        "final": "Review slides"
+      },
+      "seeds": [
+        "Review notes",
+        "Review + publish"
+      ],
+      "status": "mismatch",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ],
+        [
+          "Review notes",
+          false
+        ],
+        [
+          "Review + publish",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Review slides",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Review slides",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Review slides",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "prefix",
+      "width": 970,
+      "strategy": "bound",
+      "row": {
+        "later": "Share draft",
+        "draft": "Review",
+        "final": "Review slides"
+      },
+      "seeds": [
+        "Review notes",
+        "Review + publish"
+      ],
+      "status": "pass",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ],
+        [
+          "Review notes",
+          false
+        ],
+        [
+          "Review + publish",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Review slides",
+            true
+          ]
+        ],
+        [
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Review notes",
+            false
+          ],
+          [
+            "Review + publish",
+            false
+          ],
+          [
+            "Share draft",
+            false
+          ],
+          [
+            "Review slides",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "unicode",
+      "width": 412,
+      "strategy": "indexed",
+      "row": {
+        "later": "Chai & chat",
+        "draft": "Café 1",
+        "final": "Café 2"
+      },
+      "seeds": [
+        "Café",
+        "Lunch",
+        "Pack"
+      ],
+      "status": "mismatch",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ],
+        [
+          "Café",
+          false
+        ],
+        [
+          "Lunch",
+          false
+        ],
+        [
+          "Pack",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Café 2",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Café 2",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Café 2",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "unicode",
+      "width": 412,
+      "strategy": "bound",
+      "row": {
+        "later": "Chai & chat",
+        "draft": "Café 1",
+        "final": "Café 2"
+      },
+      "seeds": [
+        "Café",
+        "Lunch",
+        "Pack"
+      ],
+      "status": "pass",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ],
+        [
+          "Café",
+          false
+        ],
+        [
+          "Lunch",
+          false
+        ],
+        [
+          "Pack",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 1",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Café 2",
+            true
+          ]
+        ],
+        [
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Café",
+            false
+          ],
+          [
+            "Lunch",
+            false
+          ],
+          [
+            "Pack",
+            false
+          ],
+          [
+            "Chai & chat",
+            false
+          ],
+          [
+            "Café 2",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "collision",
+      "width": 800,
+      "strategy": "indexed",
+      "row": {
+        "later": "Find stage",
+        "draft": "Practice",
+        "final": "Rehearse"
+      },
+      "seeds": [
+        "Rehearse"
+      ],
+      "status": "declined",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ],
+        [
+          "Rehearse",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Rehearse",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "collision",
+      "width": 800,
+      "strategy": "bound",
+      "row": {
+        "later": "Find stage",
+        "draft": "Practice",
+        "final": "Rehearse"
+      },
+      "seeds": [
+        "Rehearse"
+      ],
+      "status": "declined",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ],
+        [
+          "Rehearse",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Rehearse",
+            false
+          ]
+        ]
+      ]
+    }
+  ]
+}
