@@ -1,0 +1,1102 @@
+{
+  "chromium": "161.0.8219.4",
+  "sha256": {
+    "agent.py": "abc0cf4830e9bcccef758656b1a7785db1f8a0c7af8d38fd303e31853eeeb810",
+    "apps.py": "de9783edc99a3674a7f52938c822c6b5b923209b074a0260afb7a951d364792d",
+    "run.py": "08d74d6a7b538a88f96a7483fede48ba375667b55ae6d9b2d912ee2de147e29e"
+  },
+  "example": {
+    "later": "Write credits",
+    "draft": "Rough cut",
+    "final": "Cut trailer"
+  },
+  "steps": [
+    {
+      "op": "create",
+      "value": "later"
+    },
+    {
+      "op": "create",
+      "value": "draft"
+    },
+    {
+      "op": "rename",
+      "value": "final",
+      "target": "draft",
+      "index": 1
+    },
+    {
+      "op": "complete",
+      "target": "final",
+      "index": 1
+    },
+    {
+      "op": "filter",
+      "name": "Completed"
+    },
+    {
+      "op": "filter",
+      "name": "Active"
+    },
+    {
+      "op": "filter",
+      "name": "All"
+    }
+  ],
+  "trials": [
+    {
+      "app": "react",
+      "case": "studio",
+      "width": 740,
+      "strategy": "indexed",
+      "row": {
+        "later": "Print maps",
+        "draft": "Venue",
+        "final": "Book venue"
+      },
+      "seeds": [],
+      "status": "pass",
+      "before": [],
+      "observed": [
+        [
+          [
+            "Print maps",
+            false
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            true
+          ]
+        ],
+        [
+          [
+            "Book venue",
+            true
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "studio",
+      "width": 740,
+      "strategy": "bound",
+      "row": {
+        "later": "Print maps",
+        "draft": "Venue",
+        "final": "Book venue"
+      },
+      "seeds": [],
+      "status": "pass",
+      "before": [],
+      "observed": [
+        [
+          [
+            "Print maps",
+            false
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            true
+          ]
+        ],
+        [
+          [
+            "Book venue",
+            true
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ]
+        ],
+        [
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "prefilled",
+      "width": 390,
+      "strategy": "indexed",
+      "row": {
+        "later": "Hang lights",
+        "draft": "Call DJ",
+        "final": "Book DJ"
+      },
+      "seeds": [
+        "Sound check"
+      ],
+      "status": "mismatch",
+      "before": [
+        [
+          "Sound check",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Book DJ",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Book DJ",
+            true
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Book DJ",
+            true
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Book DJ",
+            true
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "react",
+      "case": "prefilled",
+      "width": 390,
+      "strategy": "bound",
+      "row": {
+        "later": "Hang lights",
+        "draft": "Call DJ",
+        "final": "Book DJ"
+      },
+      "seeds": [
+        "Sound check"
+      ],
+      "status": "pass",
+      "before": [
+        [
+          "Sound check",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Book DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Book DJ",
+            true
+          ]
+        ],
+        [
+          [
+            "Book DJ",
+            true
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ]
+        ],
+        [
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Book DJ",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "studio",
+      "width": 740,
+      "strategy": "indexed",
+      "row": {
+        "later": "Print maps",
+        "draft": "Venue",
+        "final": "Book venue"
+      },
+      "seeds": [],
+      "status": "mismatch",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book venue",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book venue",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book venue",
+            true
+          ]
+        ],
+        [
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book venue",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Venue",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "studio",
+      "width": 740,
+      "strategy": "bound",
+      "row": {
+        "later": "Print maps",
+        "draft": "Venue",
+        "final": "Book venue"
+      },
+      "seeds": [],
+      "status": "pass",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            true
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book venue",
+            true
+          ]
+        ],
+        [
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Print maps",
+            false
+          ],
+          [
+            "Book venue",
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "prefilled",
+      "width": 390,
+      "strategy": "indexed",
+      "row": {
+        "later": "Hang lights",
+        "draft": "Call DJ",
+        "final": "Book DJ"
+      },
+      "seeds": [
+        "Sound check"
+      ],
+      "status": "mismatch",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ],
+        [
+          "Sound check",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book DJ",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book DJ",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book DJ",
+            true
+          ]
+        ],
+        [
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book DJ",
+            true
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ]
+      ]
+    },
+    {
+      "app": "mdn",
+      "case": "prefilled",
+      "width": 390,
+      "strategy": "bound",
+      "row": {
+        "later": "Hang lights",
+        "draft": "Call DJ",
+        "final": "Book DJ"
+      },
+      "seeds": [
+        "Sound check"
+      ],
+      "status": "pass",
+      "before": [
+        [
+          "Eat",
+          true
+        ],
+        [
+          "Sleep",
+          false
+        ],
+        [
+          "Repeat",
+          false
+        ],
+        [
+          "Sound check",
+          false
+        ]
+      ],
+      "observed": [
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Call DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Book DJ",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Book DJ",
+            true
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Book DJ",
+            true
+          ]
+        ],
+        [
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ]
+        ],
+        [
+          [
+            "Eat",
+            true
+          ],
+          [
+            "Sleep",
+            false
+          ],
+          [
+            "Repeat",
+            false
+          ],
+          [
+            "Sound check",
+            false
+          ],
+          [
+            "Hang lights",
+            false
+          ],
+          [
+            "Book DJ",
+            true
+          ]
+        ]
+      ]
+    }
+  ]
+}
