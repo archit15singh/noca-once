@@ -1,0 +1,60 @@
+<!doctype html><meta charset="utf-8"><title>Once · Inbox lab</title>
+<style>
+*{box-sizing:border-box}body{background:#e8e9e4;color:#202e31;margin:0;font:17px system-ui}main{width:900px;margin:30px auto}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between}small,b{font:600 14px monospace;letter-spacing:1px}small{color:#53736f}
+h1{font-size:34px;letter-spacing:-1.3px;margin:18px 0 22px}section{display:grid;grid-template-columns:300px auto;background:#fff;border-radius:20px;height:370px;overflow:hidden}
+aside{background:#193b3b;padding:20px 12px;color:white}aside small{color:#b0c9c3;display:block;margin:6px 12px 18px}
+button{border:none;font:600 16px system-ui;background:#e2f3ed;color:#14463d;border-radius:10px;padding:12px 18px;cursor:pointer}
+aside button{display:block;width:100%;text-align:left;margin-bottom:6px;background:transparent;color:#fff}
+aside span{display:block;font-size:14px;font-weight:400;margin-top:4px;opacity:.8}
+.active,#send{background:#bcf57c;color:#123332}article{padding:32px}h2{margin:14px 0;font-size:24px}p{line-height:1.5}
+textarea{display:block;width:100%;padding:16px;margin:14px 0;font:17px system-ui;border:1px solid #869d99;border-radius:10px;height:90px}
+footer{margin:16px 0;padding:18px 22px;background:#fff;border-radius:14px;font-weight:600}
+</style>
+<main><header><b>ONCE &nbsp; / &nbsp; INBOX LAB</b><small>OFFLINE &nbsp; • &nbsp; SIMULATED MAIL</small></header>
+<h1></h1><section><aside></aside><article></article></section>
+<footer><small>REPLAY</small><div id="caption">Waiting for a demonstration</div></footer></main>
+<script>(()=>{
+const $=s=>document.querySelector(s);
+let mode, rows, current, swapped=false;
+window.logbook=[];
+function start(flags,name){
+ mode=new Set(flags);
+ rows=[['Omar','Studio booking'],[name,'Friday rehearsal'],['Jules','Print proofs']];
+ if(mode.has('reverse'))rows.unshift(rows.splice(1,1)[0]);
+ if(mode.has('missing'))rows=rows.filter(r=>r[0]!==name);
+ if(mode.has('duplicate'))rows.push([name,'Other thread']);
+ $('h1').textContent='Reply to '+name+' about Friday rehearsal';
+ draw();$('article').innerHTML='<small>INBOX</small><h2>Choose a conversation</h2><p>One recorded example. A different inbox.</p>'
+}
+function draw(){
+ $('aside').innerHTML='<small>MESSAGES</small>';
+ rows.forEach((row,i)=>{
+  const b=document.createElement('button'); b.setAttribute('aria-label',row[0]);
+  b.innerHTML=row[0]+'<span>'+row[1]+'</span>'; if(row===current)b.className='active';
+  b.onclick=()=>{
+   if(mode.has('race')&&!swapped){rows.unshift(['Kai','New message']);swapped=true}
+   current=rows[i];draw();openRow(false)
+  };$('aside').append(b)
+ })
+}
+function openRow(expanded){
+ const menu=mode.has('menu')&&!expanded;
+ $('article').innerHTML='<small>FROM</small><div id="sender"></div><h2></h2><p>Could you confirm the time for Friday?</p><nav><button></button></nav>';
+ $('#sender').textContent=current[0];$('h2').textContent=current[1];
+ const b=$('nav button');b.textContent=menu?'More actions':mode.has('unknown')?'Respond':'Reply';
+ b.onclick=()=>menu?openRow(true):compose()
+}
+function compose(){
+ $('article').innerHTML='<small>REPLY TO</small><div id="sender"></div><h2></h2><textarea aria-label="Message"></textarea><nav><button id="send">Send</button></nav>';
+ $('#sender').textContent=mode.has('redirect')?'Someone else':current[0];
+ $('h2').textContent=current[1];
+ if(mode.has('draft'))$('textarea').value='Existing draft';
+ $('textarea').oninput=()=>logbook.push(['edit',$('#sender').textContent,$('textarea').value]);
+ $('#send').onclick=()=>{
+  logbook.push(['send',$('#sender').textContent,$('textarea').value]);
+  $('article').innerHTML='<small>SIMULATION COMPLETE</small><h2>Reply recorded locally</h2><p></p>';
+  $('article p').textContent=logbook.at(-1).slice(1).join('   /   ')
+ }
+}
+window.start=start;})();</script>

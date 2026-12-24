@@ -1,0 +1,41 @@
+{
+  "source": "https://raw.githubusercontent.com/stanfordnlp/miniwob-plusplus-demos/6506e1a444f32af99c487bd59be5b925476d9108/clean-demos/email-inbox-nl-turk/email-inbox-nl-turk_323Q6SJS8JAA5TITIXAJOB47KPNFHR_d3.json.gz",
+  "sha256": "f0d20ccb612ecbf238de0e02462cfb12ec3cd4a60957517557e6c1dd1ed05ba9",
+  "states": 114,
+  "steps": [
+    {
+      "state": 6,
+      "xy": [
+        55,
+        91
+      ],
+      "op": "open",
+      "slot": "by"
+    },
+    {
+      "state": 12,
+      "xy": [
+        47,
+        164
+      ],
+      "op": "reply"
+    },
+    {
+      "state": 18,
+      "xy": [
+        54,
+        116
+      ],
+      "op": "fill",
+      "slot": "message"
+    },
+    {
+      "state": 112,
+      "xy": [
+        144,
+        60
+      ],
+      "op": "send"
+    }
+  ]
+}
