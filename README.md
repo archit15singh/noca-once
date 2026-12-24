@@ -94,10 +94,13 @@ In Chromium I loaded [W3Schools](https://www.w3schools.com/html/html_forms.asp),
 | [Five familiar pages](evidence/transfer/prior.json), same page | 10/10 | 0 | 0 |
 | Familiar pages, different websites | 4/40 | 36 | 0 |
 | [Three held-out pages](evidence/transfer/heldout.json) | 8/30 | 22 | 0 |
+| [Two additional demo pages](evidence/transfer/extra.json) | 8/20 | 12 | 0 |
 
 The original local recorder captured **0/5** complete public-page traces because it required explicit autocomplete opt-out and skipped textareas. A narrow [offline adapter](transfer.py) captured **5/5**. It records changed fields from a scripted teacher, learns the example slots, and uses a fixed vocabulary of labels, placeholder text and autocomplete hints. It checks that every target is unique before editing. Raw HTML names alone produced ambiguity on W3Schools during development, so the final matcher uses them only to detect conflicts.
 
 The [frozen matcher](https://github.com/archit15singh/noca-once/commit/8653431f4a9526131c7bf6bcb67e3f07f43bc872) was first tuned on the five familiar pages. We then tested previously unseen destination pages from Bootstrap, DemoQA and [Test Automation Practice](https://testautomationpractice.blogspot.com/). DemoQA also supplied a different training page. Each cell uses two input rows paired with 1100 and 390 pixel viewports. The two name demonstrations share the same schema and yield the same transfer behavior. All eight new matches are variations of that one task. Unrelated workflows, like a customer name and delivery instructions, did not transfer. Abstentions are reported separately and count as uncompleted tasks.
+
+A later run used the unchanged matcher on [TutorialsPoint](https://www.tutorialspoint.com/selenium/practice/register.php) and [Automation Testing](https://demo.automationtesting.in/Register.html). Both have first and last name fields. Each accepted the two name workflows at both widths. All other workflows abstained. The [first attempt](evidence/transfer/extra-interrupted.json) lost three page loads to a Chromium network change. The table uses a complete rerun. A third candidate, [Techlistic](https://www.techlistic.com/p/selenium-practice-form.html), was unavailable during setup and excluded before testing.
 
 The [evaluation script](matrix.py) uses site-specific selectors to teach, wait for page readiness and score both target values. The matcher receives no selectors from the destination. It looks only at visible editable text controls. The grader also counts changes among text inputs and textareas. This checks immediate field values, not form acceptance. These public-page tests use Playwright. The NOCA run below covers the local poster studio.
 
@@ -106,6 +109,7 @@ After installing the dependencies above, reproduce the study with:
 ```sh
 python matrix.py --out .local/transfer
 python matrix.py --heldout --out .local/transfer
+python matrix.py --extra --out .local/transfer
 python review.py
 ```
 

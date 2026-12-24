@@ -7,7 +7,7 @@ from base64 import b64encode
 
 from playwright.sync_api import sync_playwright
 
-from matrix import OLD, NEW, ROWS
+from matrix import OLD, NEW, EXTRA, ROWS
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "evidence" / "transfer"
@@ -37,6 +37,7 @@ def capture(site, index):
 if __name__ == "__main__":
     prior = check("prior.json", OLD)
     fresh = check("heldout.json", NEW)
+    extra = check("extra.json", EXTRA)
     rows = ""
     for source, label in zip(OLD, ("Selenium", "httpbin", "W3Schools", "DemoQA text", "WebdriverU")):
         rows += f"<tr><td>{label}</td>"
@@ -75,4 +76,4 @@ if __name__ == "__main__":
         page.set_content(html)
         page.screenshot(path=str(OUT / "matrix.png"), full_page=True)
         browser.close()
-    print(f"Checked {len(prior)} prior and {len(fresh)} held-out trials")
+    print(f"Checked {len(prior)} prior, {len(fresh)} held-out and {len(extra)} additional trials")

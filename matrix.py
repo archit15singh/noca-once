@@ -22,12 +22,18 @@ NEW = {
     "practice": ("https://demoqa.com/automation-practice-form", ["#firstName", "#lastName"]),
     "testautomation": ("https://testautomationpractice.blogspot.com/", ["#name", "#textarea"]),
 }
+EXTRA = {
+    "tutorialspoint": ("https://www.tutorialspoint.com/selenium/practice/register.php",
+                       ["#firstname", "#lastname"]),
+    "automationtesting": ("https://demo.automationtesting.in/Register.html",
+                          ["[placeholder='First Name']", "[placeholder='Last Name']"]),
+}
 EXAMPLE = {"a": "Paper Moon", "b": "Silver Lake"}
 ROWS = {1100: {"a": "Sea Glass", "b": "North Pier"}, 390: {"a": "Day Break", "b": "South Hill"}}
 
 
-def run(browser, heldout, out):
-    destinations = NEW if heldout else OLD
+def run(browser, heldout, out, extra=False):
+    destinations = EXTRA if extra else NEW if heldout else OLD
     report = dict(engine=browser.version,
                   learner_sha256=sha256(Path(__file__).with_name("transfer.py").read_bytes()).hexdigest(),
                   sources=OLD, destinations=destinations, example=EXAMPLE, rows=ROWS,
@@ -83,14 +89,16 @@ def run(browser, heldout, out):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, default=Path(".local/transfer"))
-    parser.add_argument("--heldout", action="store_true")
+    split = parser.add_mutually_exclusive_group()
+    split.add_argument("--heldout", action="store_true")
+    split.add_argument("--extra", action="store_true")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
-        report = run(browser, args.heldout, args.out)
+        report = run(browser, args.heldout, args.out, args.extra)
         browser.close()
-    name = "heldout" if args.heldout else "prior"
+    name = "extra" if args.extra else "heldout" if args.heldout else "prior"
     (args.out / f"{name}.json").write_text(json.dumps(report, indent=2) + "\n")
     from collections import Counter
     print(report["legacy_trace"], Counter(t["status"] for t in report["trials"]), report["errors"])
