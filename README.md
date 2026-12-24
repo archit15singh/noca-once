@@ -2,6 +2,12 @@
 
 Teach a browser once. Replay the workflow with new data, even in another app.
 
+## What if a message arrives mid-click?
+
+[Watch a reply recover from an inbox reorder](human/demo.gif) · [Source trace, methods and results](human/README.md)
+
+A recorded human interaction from MiniWoB++ supplies four actions. In a local inbox, a new message moves the intended row and Reply can move into a menu. With explicit recovery rules the replay completed 8/10 valid reserved cases and left 12/12 invalid cases untouched. The baseline completed 0/10 and left 8/12 invalid cases untouched. All messages are simulated.
+
 ## A task moves from row two to row five
 
 I recorded seven actions in TodoMVC React. On MDN TodoMatic, replaying the recorded row number renamed an existing task called **Sleep**. Following the task created in the demonstration let the browser rename and complete the right one instead.
