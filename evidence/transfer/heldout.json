@@ -1,0 +1,360 @@
+{
+  "engine": "161.0.8219.4",
+  "learner_sha256": "568f3f060086f25685cf77947b65aea2c429640606e3ed16d5cf756ef4ce281b",
+  "sources": {
+    "selenium": [
+      "https://www.selenium.dev/selenium/web/web-form.html",
+      [
+        "#my-text-id",
+        "textarea"
+      ]
+    ],
+    "httpbin": [
+      "https://httpbin.org/forms/post",
+      [
+        "[name=custname]",
+        "[name=comments]"
+      ]
+    ],
+    "w3schools": [
+      "https://www.w3schools.com/html/html_forms.asp",
+      [
+        "#fname",
+        "#lname"
+      ]
+    ],
+    "demoqa": [
+      "https://demoqa.com/text-box",
+      [
+        "#userName",
+        "#currentAddress"
+      ]
+    ],
+    "webdriver": [
+      "https://www.webdriveruniversity.com/Contact-Us/contactus.html",
+      [
+        "[name=first_name]",
+        "[name=last_name]"
+      ]
+    ]
+  },
+  "destinations": {
+    "bootstrap": [
+      "https://getbootstrap.com/docs/5.3/examples/checkout/",
+      [
+        "#firstName",
+        "#lastName"
+      ]
+    ],
+    "practice": [
+      "https://demoqa.com/automation-practice-form",
+      [
+        "#firstName",
+        "#lastName"
+      ]
+    ],
+    "testautomation": [
+      "https://testautomationpractice.blogspot.com/",
+      [
+        "#name",
+        "#textarea"
+      ]
+    ]
+  },
+  "example": {
+    "a": "Paper Moon",
+    "b": "Silver Lake"
+  },
+  "rows": {
+    "1100": {
+      "a": "Sea Glass",
+      "b": "North Pier"
+    },
+    "390": {
+      "a": "Day Break",
+      "b": "South Hill"
+    }
+  },
+  "legacy_trace": {
+    "selenium": false,
+    "httpbin": false,
+    "w3schools": false,
+    "demoqa": false,
+    "webdriver": false
+  },
+  "workflows": {
+    "selenium": [
+      {
+        "role": "textbox",
+        "name": "textinput",
+        "slot": "a"
+      },
+      {
+        "role": "textbox",
+        "name": "textarea",
+        "slot": "b"
+      }
+    ],
+    "httpbin": [
+      {
+        "role": "textbox",
+        "name": "customername",
+        "slot": "a"
+      },
+      {
+        "role": "textbox",
+        "name": "deliveryinstructions",
+        "slot": "b"
+      }
+    ],
+    "w3schools": [
+      {
+        "role": "textbox",
+        "name": "firstname",
+        "slot": "a"
+      },
+      {
+        "role": "textbox",
+        "name": "lastname",
+        "slot": "b"
+      }
+    ],
+    "demoqa": [
+      {
+        "role": "textbox",
+        "name": "fullname",
+        "slot": "a"
+      },
+      {
+        "role": "textbox",
+        "name": "currentaddress",
+        "slot": "b"
+      }
+    ],
+    "webdriver": [
+      {
+        "role": "textbox",
+        "name": "firstname",
+        "slot": "a"
+      },
+      {
+        "role": "textbox",
+        "name": "lastname",
+        "slot": "b"
+      }
+    ]
+  },
+  "errors": [],
+  "trials": [
+    {
+      "source": "selenium",
+      "destination": "bootstrap",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "httpbin",
+      "destination": "bootstrap",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "w3schools",
+      "destination": "bootstrap",
+      "width": 1100,
+      "changed": 2,
+      "status": "match"
+    },
+    {
+      "source": "demoqa",
+      "destination": "bootstrap",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "webdriver",
+      "destination": "bootstrap",
+      "width": 1100,
+      "changed": 2,
+      "status": "match"
+    },
+    {
+      "source": "selenium",
+      "destination": "bootstrap",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "httpbin",
+      "destination": "bootstrap",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "w3schools",
+      "destination": "bootstrap",
+      "width": 390,
+      "changed": 2,
+      "status": "match"
+    },
+    {
+      "source": "demoqa",
+      "destination": "bootstrap",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "webdriver",
+      "destination": "bootstrap",
+      "width": 390,
+      "changed": 2,
+      "status": "match"
+    },
+    {
+      "source": "selenium",
+      "destination": "practice",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "httpbin",
+      "destination": "practice",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "w3schools",
+      "destination": "practice",
+      "width": 1100,
+      "changed": 2,
+      "status": "match"
+    },
+    {
+      "source": "demoqa",
+      "destination": "practice",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "webdriver",
+      "destination": "practice",
+      "width": 1100,
+      "changed": 2,
+      "status": "match"
+    },
+    {
+      "source": "selenium",
+      "destination": "practice",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "httpbin",
+      "destination": "practice",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "w3schools",
+      "destination": "practice",
+      "width": 390,
+      "changed": 2,
+      "status": "match"
+    },
+    {
+      "source": "demoqa",
+      "destination": "practice",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "webdriver",
+      "destination": "practice",
+      "width": 390,
+      "changed": 2,
+      "status": "match"
+    },
+    {
+      "source": "selenium",
+      "destination": "testautomation",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "httpbin",
+      "destination": "testautomation",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "w3schools",
+      "destination": "testautomation",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "demoqa",
+      "destination": "testautomation",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "webdriver",
+      "destination": "testautomation",
+      "width": 1100,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "selenium",
+      "destination": "testautomation",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "httpbin",
+      "destination": "testautomation",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "w3schools",
+      "destination": "testautomation",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "demoqa",
+      "destination": "testautomation",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    },
+    {
+      "source": "webdriver",
+      "destination": "testautomation",
+      "width": 390,
+      "changed": 0,
+      "status": "abstain"
+    }
+  ]
+}

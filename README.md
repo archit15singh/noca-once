@@ -6,7 +6,7 @@ I taught a poster studio to fill in a venue, opening time and title, preview the
 
 ![Two browser replays, first Signal Night and then Low Tide on the rearranged page](evidence/replay.gif)
 
-[Learned workflow](evidence/workflow.json) · [Browser runs](evidence/report.json) · [NOCA replay](evidence/noca.json) · [Final poster](evidence/poster.png)
+[Learned workflow](evidence/workflow.json) · [Browser runs](evidence/report.json) · [NOCA replay](evidence/noca.json) · [Final poster](evidence/poster.png) · [Cross-site results](#can-a-workflow-travel-between-websites)
 
 ## Try it
 
@@ -60,6 +60,34 @@ A scripted teacher demonstrates the workflow once in real Chromium. The browser 
 | NOCA standalone replay with a fourth new row | 1/1 approved |
 
 The nine positive Playwright cases reuse three held-out rows. Each compares the poster title, venue and time, and final status against the requested values in the page DOM. A test also records a separate one-field signature form. This small controlled study says little about unrelated real sites. The committed reports use a scripted demonstration, with synthetic data throughout.
+
+## Can a workflow travel between websites?
+
+In Chromium I loaded [W3Schools](https://www.w3schools.com/html/html_forms.asp), went offline and demonstrated filling first and last name once. The same two slots replayed on [Bootstrap checkout](https://getbootstrap.com/docs/5.3/examples/checkout/) and [DemoQA practice](https://demoqa.com/automation-practice-form) with new synthetic inputs. No forms were submitted.
+
+![Five source forms tested against three new pages with live field captures](evidence/transfer/matrix.png)
+
+| Chromium replay | Exact two-field matches | No edits | Wrong edits observed |
+| --- | ---: | ---: | ---: |
+| [Five familiar pages](evidence/transfer/prior.json), same page | 10/10 | 0 | 0 |
+| Familiar pages, different websites | 4/40 | 36 | 0 |
+| [Three held-out pages](evidence/transfer/heldout.json) | 8/30 | 22 | 0 |
+
+The original local recorder captured **0/5** complete public-page traces because it required explicit autocomplete opt-out and skipped textareas. A narrow [offline adapter](transfer.py) captured **5/5**. It records changed fields from a scripted teacher, learns the example slots, and uses a fixed vocabulary of labels, placeholder text and autocomplete hints. It checks that every target is unique before editing. Raw HTML names alone produced ambiguity on W3Schools during development, so the final matcher uses them only to detect conflicts.
+
+The [frozen matcher](https://github.com/archit15singh/noca-once/commit/8653431f4a9526131c7bf6bcb67e3f07f43bc872) was first tuned on the five familiar pages. We then tested previously unseen destination pages from Bootstrap, DemoQA and [Test Automation Practice](https://testautomationpractice.blogspot.com/). DemoQA also supplied a different training page. Each cell uses two input rows paired with 1100 and 390 pixel viewports. The two name demonstrations share the same schema and yield the same transfer behavior. All eight new matches are variations of that one task. Unrelated workflows, like a customer name and delivery instructions, did not transfer. Abstentions are reported separately and count as uncompleted tasks.
+
+The [evaluation script](matrix.py) uses site-specific selectors to teach, wait for page readiness and score both target values. The matcher receives no selectors from the destination. It looks only at visible editable text controls. The grader also counts changes among text inputs and textareas. This checks immediate field values, not form acceptance. These public-page tests use Playwright. The NOCA run below covers the local poster studio.
+
+After installing the dependencies above, reproduce the study with:
+
+```sh
+python matrix.py --out .local/transfer
+python matrix.py --heldout --out .local/transfer
+python review.py
+```
+
+The matrix commands need internet access for the initial anonymous page loads. They allow same-host GET requests for documents, styles and scripts only, disable form submission, cut network access before synthetic input, and discard each browser context. Use the bundled public demo list only. Live sites may change. The offline review command checks the saved reports for complete trial coverage and matching learner hashes, then rebuilds the chart from the committed data and cropped field screenshots.
 
 ## Optional NVIDIA NOCA replay
 
