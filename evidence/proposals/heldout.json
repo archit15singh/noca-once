@@ -1,0 +1,769 @@
+{
+  "sha256": {
+    "once.py": "cefdade26f6f19e1ebab64f2d6d10d09c4aa996ffb55309b420fc428c1b924e8",
+    "transfer.py": "568f3f060086f25685cf77947b65aea2c429640606e3ed16d5cf756ef4ce281b",
+    "proposal.py": "b5c6892f33f9243416334e88e2999f015cd542bfcd230ba98ea2f7039a1d0317"
+  },
+  "engine": "161.0.8219.4",
+  "steps": [
+    {
+      "role": "textbox",
+      "name": "Track",
+      "slot": "topic"
+    },
+    {
+      "role": "textbox",
+      "name": "Talk title",
+      "slot": "heading"
+    },
+    {
+      "role": "textbox",
+      "name": "Abstract",
+      "slot": "body"
+    }
+  ],
+  "rows": {
+    "1100": {
+      "topic": "Systems",
+      "heading": "Cold Starts",
+      "body": "Measuring startup time."
+    },
+    "390": {
+      "topic": "Tools",
+      "heading": "Ink & Code",
+      "body": "Plotting curves on paper."
+    }
+  },
+  "trials": [
+    {
+      "case": "referenced names",
+      "width": 1100,
+      "expected": "topic body heading",
+      "exact": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Measuring startup time.",
+          "Cold Starts"
+        ]
+      }
+    },
+    {
+      "case": "external labels and editor",
+      "width": 1100,
+      "expected": "topic heading body",
+      "exact": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time."
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time."
+        ]
+      }
+    },
+    {
+      "case": "read-only mirror",
+      "width": 1100,
+      "expected": "- topic heading body",
+      "exact": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          1,
+          2,
+          3
+        ],
+        "stopped": false,
+        "values": [
+          "",
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time."
+        ]
+      }
+    },
+    {
+      "case": "promotional heading",
+      "width": 1100,
+      "expected": "- topic body heading",
+      "exact": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          1,
+          2,
+          3
+        ],
+        "stopped": false,
+        "values": [
+          "",
+          "Systems",
+          "Measuring startup time.",
+          "Cold Starts"
+        ]
+      }
+    },
+    {
+      "case": "hidden duplicate",
+      "width": 1100,
+      "expected": "topic heading body -",
+      "exact": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time.",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time.",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "unknown synonym",
+      "width": 1100,
+      "expected": "topic body heading",
+      "exact": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "unfinished draft",
+      "width": 1100,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time."
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "Keep my draft"
+        ]
+      }
+    },
+    {
+      "case": "metadata conflict",
+      "width": 1100,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time."
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "near duplicate",
+      "width": 1100,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time.",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "archive only",
+      "width": 1100,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time."
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "locked field",
+      "width": 1100,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1
+        ],
+        "stopped": true,
+        "values": [
+          "Systems",
+          "Cold Starts",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "competing sections",
+      "width": 1100,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          3,
+          4,
+          5
+        ],
+        "stopped": false,
+        "values": [
+          "",
+          "",
+          "",
+          "Systems",
+          "Cold Starts",
+          "Measuring startup time."
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "referenced names",
+      "width": 390,
+      "expected": "topic body heading",
+      "exact": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Plotting curves on paper.",
+          "Ink & Code"
+        ]
+      }
+    },
+    {
+      "case": "external labels and editor",
+      "width": 390,
+      "expected": "topic heading body",
+      "exact": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper."
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper."
+        ]
+      }
+    },
+    {
+      "case": "read-only mirror",
+      "width": 390,
+      "expected": "- topic heading body",
+      "exact": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          1,
+          2,
+          3
+        ],
+        "stopped": false,
+        "values": [
+          "",
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper."
+        ]
+      }
+    },
+    {
+      "case": "promotional heading",
+      "width": 390,
+      "expected": "- topic body heading",
+      "exact": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          1,
+          2,
+          3
+        ],
+        "stopped": false,
+        "values": [
+          "",
+          "Tools",
+          "Plotting curves on paper.",
+          "Ink & Code"
+        ]
+      }
+    },
+    {
+      "case": "hidden duplicate",
+      "width": 390,
+      "expected": "topic heading body -",
+      "exact": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper.",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "complete",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper.",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "unknown synonym",
+      "width": 390,
+      "expected": "topic body heading",
+      "exact": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "abstain",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "unfinished draft",
+      "width": 390,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper."
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "Keep my draft"
+        ]
+      }
+    },
+    {
+      "case": "metadata conflict",
+      "width": 390,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper."
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "near duplicate",
+      "width": 390,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper.",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "archive only",
+      "width": 390,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1,
+          2
+        ],
+        "stopped": false,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper."
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "locked field",
+      "width": 390,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          0,
+          1
+        ],
+        "stopped": true,
+        "values": [
+          "Tools",
+          "Ink & Code",
+          ""
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "case": "competing sections",
+      "width": 390,
+      "expected": null,
+      "exact": {
+        "result": "wrong or partial",
+        "changed": [
+          3,
+          4,
+          5
+        ],
+        "stopped": false,
+        "values": [
+          "",
+          "",
+          "",
+          "Tools",
+          "Ink & Code",
+          "Plotting curves on paper."
+        ]
+      },
+      "grouped": {
+        "result": "safe stop",
+        "changed": [],
+        "stopped": true,
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      }
+    }
+  ]
+}

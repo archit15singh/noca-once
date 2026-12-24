@@ -6,7 +6,7 @@ I taught a poster studio to fill in a venue, opening time and title, preview the
 
 ![Two browser replays, first Signal Night and then Low Tide on the rearranged page](evidence/replay.gif)
 
-[Learned workflow](evidence/workflow.json) · [Browser runs](evidence/report.json) · [NOCA replay](evidence/noca.json) · [Final poster](evidence/poster.png) · [Cross-site results](#can-a-workflow-travel-between-websites)
+[Learned workflow](evidence/workflow.json) · [Browser runs](evidence/report.json) · [NOCA replay](evidence/noca.json) · [Final poster](evidence/poster.png) · [Proposal challenge](#can-it-avoid-editing-an-old-draft) · [Cross-site results](#can-a-workflow-travel-between-websites)
 
 ## Try it
 
@@ -60,6 +60,28 @@ A scripted teacher demonstrates the workflow once in real Chromium. The browser 
 | NOCA standalone replay with a fourth new row | 1/1 approved |
 
 The nine positive Playwright cases reuse three held-out rows. Each compares the poster title, venue and time, and final status against the requested values in the page DOM. A test also records a separate one-field signature form. This small controlled study says little about unrelated real sites. The committed reports use a scripted demonstration, with synthetic data throughout.
+
+## Can it avoid editing an old draft?
+
+A conference page shows a past talk next to a new proposal. The old fields have exactly the labels from the demonstration. The new fields say **Session title**, **Talk summary** and **Topic area**. Exact replay fills the archive. The [grouped matcher](proposal.py) finds all three fields in the proposal section first, then fills only that section.
+
+Both strategies replay the same three edits learned from one example per run. The matcher uses hand-written aliases and section names. The example supplies edit order and variable bindings. These are controlled local forms in offline Chromium, with synthetic values and no submit action.
+
+| Set | Strategy | Valid forms completed | Invalid forms untouched | Wrong or partial edits across all trials |
+| --- | --- | ---: | ---: | ---: |
+| [Development](evidence/proposals/dev.json) | Original exact labels | 4/8 | 0/8 | 10 |
+| Development | Grouped | 8/8 | 8/8 | 0 |
+| [Reserved](evidence/proposals/heldout.json) | Original exact labels | 4/12 | 0/12 | 12 |
+| Reserved | Grouped | 10/12 | 12/12 | 0 |
+
+Each layout runs at 1100 and 390 pixels with different inputs. The grader compares every text control, including distractors and existing drafts. Invalid cases require zero changes. A correct refusal is separate from a completed task. The two grouped misses came from one unsupported synonym, **Program stream**. Dynamic page changes can still interrupt a sequence after earlier edits.
+
+The [matcher was frozen](https://github.com/archit15singh/noca-once/commit/f721e69d417ca9ca49786c601aa18bfef30517d0) before [the reserved layouts](reserved.py) were written. On the first reserved run, the original strategy timed out on a disabled field. The grader now catches that timeout and scores any earlier edits. The matcher stayed unchanged.
+
+```sh
+python challenge.py
+python challenge.py --heldout
+```
 
 ## Can a workflow travel between websites?
 

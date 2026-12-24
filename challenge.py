@@ -5,6 +5,8 @@ from collections import Counter
 from hashlib import sha256
 from pathlib import Path
 
+from playwright.sync_api import TimeoutError as BrowserTimeout
+
 from once import RECORDER, learn, replay, studio
 from proposal import fill
 
@@ -62,7 +64,7 @@ def trial(page, actor, steps, row, html, order):
     if actor is replay:
         try:
             replay(page, steps, row)
-        except ValueError:
+        except (ValueError, BrowserTimeout):
             stopped = True
     else:
         stopped = not actor(page, steps, row)
