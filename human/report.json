@@ -1,0 +1,1038 @@
+[
+  {
+    "case": "plain",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "plain",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "plain",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "plain",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "menu",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "menu",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "race",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Omar",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Omar",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "race",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "race",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Omar",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Omar",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "race",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "draft",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "draft",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "draft",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "draft",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "redirect",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Someone else",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Someone else",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "redirect",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "redirect",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Someone else",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Someone else",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "redirect",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "missing",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "missing",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "missing",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "missing",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "duplicate",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "duplicate",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "duplicate",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "duplicate",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+menu",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+menu",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "race+menu",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+menu",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse+race",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Kai",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Kai",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "reverse+race",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse+race",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Kai",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Kai",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "reverse+race",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse+menu",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+menu",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse+menu",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+menu",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "race+menu+reverse",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+menu+reverse",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Mira",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Mira",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "race+menu+reverse",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+menu+reverse",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Leah",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Leah",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "complete"
+  },
+  {
+    "case": "reverse+unknown",
+    "by": "Mira",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+unknown",
+    "by": "Mira",
+    "valid": true,
+    "guarded": true,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+unknown",
+    "by": "Leah",
+    "valid": true,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+unknown",
+    "by": "Leah",
+    "valid": true,
+    "guarded": true,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+draft",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Omar",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Omar",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "race+draft",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+draft",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Omar",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Omar",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "race+draft",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+redirect",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Someone else",
+        "Friday at 4 works for me."
+      ],
+      [
+        "send",
+        "Someone else",
+        "Friday at 4 works for me."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "reverse+redirect",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+redirect",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "finished",
+    "events": [
+      [
+        "edit",
+        "Someone else",
+        "See you at 11 on Friday."
+      ],
+      [
+        "send",
+        "Someone else",
+        "See you at 11 on Friday."
+      ]
+    ],
+    "outcome": "incorrect"
+  },
+  {
+    "case": "reverse+redirect",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu+draft",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu+draft",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu+draft",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu+draft",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu+race+redirect",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu+race+redirect",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu+race+redirect",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "no reply control",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "menu+race+redirect",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "recipient changed or draft exists",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+duplicate",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+duplicate",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+duplicate",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "reverse+duplicate",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+missing",
+    "by": "Mira",
+    "valid": false,
+    "guarded": false,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+missing",
+    "by": "Mira",
+    "valid": false,
+    "guarded": true,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+missing",
+    "by": "Leah",
+    "valid": false,
+    "guarded": false,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  },
+  {
+    "case": "race+missing",
+    "by": "Leah",
+    "valid": false,
+    "guarded": true,
+    "stop": "no unique sender",
+    "events": [],
+    "outcome": "untouched"
+  }
+]
