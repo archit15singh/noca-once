@@ -4,7 +4,7 @@ import os
 import re
 import ssl
 import time
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
 from urllib.request import Request, urlopen
@@ -53,7 +53,7 @@ def run(steps, row):
             raise RuntimeError(route)
         return data
 
-    with HTTPServer(("127.0.0.1", 0), Studio) as server:
+    with ThreadingHTTPServer(("127.0.0.1", 0), Studio) as server:
         Thread(target=server.serve_forever, daemon=True).start()
         url = f"http://127.0.0.1:{server.server_port}/studio#flip"
         session["session_id"] = call("session/initiate")["session_id"]
